@@ -1,0 +1,20 @@
+Adjectives vs Adverbs Tool
+
+Description:
+This is a simple Python/Streamlit application designed to help teachers test students on adjectives vs adverbs in a broader context. Teachers can input student names and their marks, and the tool will display all entries in a simple list.
+
+How to Run:
+1. Install Streamlit if not installed:
+   pip install streamlit
+
+2. Run the app:
+   streamlit run app.py
+
+Features:
+- Add student names and marks
+- Store scores in session memory
+- Display all students and their marks
+
+Notes:
+- Marks should be between 0 to 100.
+- The tool focuses on adjectives vs adverbs in context-based exercises.
